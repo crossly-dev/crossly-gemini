@@ -1,0 +1,6 @@
+description = "Find Crossly listings that have not sold for a while and suggest price drops."
+prompt = """
+Using the Crossly tools, find my active listings older than {{args}} (if empty, 60 days) with no sale.
+Show them sorted by age with price and the marketplaces they are live on, and suggest a new price for each.
+Do not change any price until I confirm which ones to apply.
+"""

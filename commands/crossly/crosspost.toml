@@ -1,0 +1,5 @@
+description = "Create a Crossly listing and crosspost it to marketplaces."
+prompt = """
+Create a Crossly listing from this description and crosspost it: {{args}}
+First check which marketplaces I have connected and ask which ones to use if I did not say. Create the inventory item, then the listing, then poll until each marketplace is live or failed and report the result per marketplace with links.
+"""

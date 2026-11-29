@@ -1,0 +1,23 @@
+{
+  "name": "crossly",
+  "version": "1.0.0",
+  "description": "Crosslist on eBay, Poshmark, Mercari, Depop, Etsy and more from Gemini CLI: listings, inventory, orders, sales and offers through Crossly.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "crossly": {
+      "command": "npx",
+      "args": ["-y", "@crossly/mcp"],
+      "env": {
+        "CROSSLY_TOOLSETS": "core"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Crossly personal access token",
+      "description": "Create one at crossly.net > Settings > API & developers > Personal Access Tokens (starts with crossly_pat_).",
+      "envVar": "CROSSLY_PAT",
+      "sensitive": true
+    }
+  ]
+}

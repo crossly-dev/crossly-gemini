@@ -1,0 +1,5 @@
+description = "Summarize Crossly sales and profit for a period (default: this week)."
+prompt = """
+Using the Crossly tools, summarize my sales for: {{args}} (if empty, use the last 7 days).
+Report: number of sales, revenue, marketplace fees, net profit, and a breakdown by marketplace, then list the sales (item, marketplace, price, net, date). Read-only: change nothing.
+"""
