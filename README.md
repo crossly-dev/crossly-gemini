@@ -1,5 +1,7 @@
 # Crossly extension for Gemini CLI
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Docs](https://img.shields.io/badge/docs-crossly.net-0a7cff.svg)](https://crossly.net/docs/mcp-agent)
+
 Run a reselling business from [Gemini CLI](https://github.com/google-gemini/gemini-cli). This extension connects Gemini to [Crossly](https://crossly.net), the crosslisting platform for resellers, through Crossly's official MCP server [`@crossly/mcp`](https://www.npmjs.com/package/@crossly/mcp).
 
 ```bash
@@ -44,6 +46,12 @@ Or use the commands:
 ## Support
 
 support@crossly.net · Docs: https://crossly.net/docs/mcp-agent · Issues: https://github.com/crossly-dev/crossly-gemini/issues
+
+## Links
+
+- [Create a free Crossly account](https://crossly.net/register)
+- [MCP and AI agent guide](https://crossly.net/docs/mcp-agent)
+- [All Crossly developer tools](https://github.com/crossly-dev)
 
 ## License
 
